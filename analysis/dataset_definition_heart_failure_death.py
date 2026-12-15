@@ -1,4 +1,4 @@
-from ehrql import create_dataset, months
+rom ehrql import create_dataset, months
 from ehrql.tables.core import patients, ons_deaths
 from ehrql.tables.tpp import apcs, practice_registrations
 
